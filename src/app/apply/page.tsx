@@ -120,7 +120,7 @@ export default function ApplyPage() {
                   <option value="installment-12">Installment — 12 Months</option>
                   <option value="installment-24">Installment — 24 Months</option>
                   <option value="mortgage">Mortgage</option>
-                  <option value="discuss">I'd Like to Discuss Options</option>
+                  <option value="discuss">I&apos;d Like to Discuss Options</option>
                 </select>
                 {errors.paymentPlan && <p className="text-brand-red text-xs mt-1">{errors.paymentPlan.message}</p>}
               </div>
